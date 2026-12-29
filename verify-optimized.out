@@ -1,0 +1,40 @@
+orientation 0 roles 9 compatible sets 50 generators 6 slope checks 600 truncated checks 6300 max m 8 sharp scores {0: 0, 1: 1}
+orientation 1 roles 8 compatible sets 45 generators 4 slope checks 360 truncated checks 1350 max m 4 sharp scores {0: 0, 1: 1}
+orientation 0 literal generator slope checks 12 literal truncated checks 126 maxima (0, 1)
+orientation 1 literal generator slope checks 8 literal truncated checks 30 maxima (0, 1)
+m 1 relative orientation 0 labelled pairs 4 distinct alpha/overlap combinations 2
+m 1 relative orientation 1 labelled pairs 4 distinct alpha/overlap combinations 2
+m 1 relative orientation 2 labelled pairs 4 distinct alpha/overlap combinations 2
+m 2 relative orientation 0 labelled pairs 36 distinct alpha/overlap combinations 4
+m 2 relative orientation 1 labelled pairs 36 distinct alpha/overlap combinations 3
+m 2 relative orientation 2 labelled pairs 36 distinct alpha/overlap combinations 3
+m 3 relative orientation 0 labelled pairs 400 distinct alpha/overlap combinations 6
+m 3 relative orientation 1 labelled pairs 400 distinct alpha/overlap combinations 4
+m 3 relative orientation 2 labelled pairs 400 distinct alpha/overlap combinations 4
+m orientation tuples max(alpha-2m) max(alpha+overlap-2m)
+1 0 4 0 1
+1 1 4 0 1
+2 0 12 0 1
+2 1 10 0 1
+3 0 28 0 1
+3 1 20 0 1
+4 0 57 0 1
+4 1 35 0 1
+5 0 104 0 1
+5 1 56 0 1
+6 0 176 0 1
+6 1 84 0 1
+7 0 280 0 1
+7 1 120 0 1
+8 0 425 0 1
+8 1 165 0 1
+9 0 620 0 1
+9 1 220 0 1
+10 0 876 0 1
+10 1 286 0 1
+11 0 1204 0 1
+11 1 364 0 1
+12 0 1617 0 1
+12 1 455 0 1
+PASS full integer tuples 7222 m=1..12
+PASS both all-m inequalities; independent finite certificates and complete small census
